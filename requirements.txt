@@ -1,9 +1,0 @@
-streamlit
-pandas
-plotly
-gspread
-oauth2client
-streamlit-autorefresh
-folium
-streamlit-folium
-openpyxl
