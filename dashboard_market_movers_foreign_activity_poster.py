@@ -13,8 +13,6 @@ import streamlit as st
 import pandas as pd
 import yfinance as yf
 import altair as alt
-import auth  # Modul autentikasi: auth.py
-
 
 ROOT_DIR = Path(__file__).resolve().parent
 TICKER_FILE = ROOT_DIR / "idx_tickers.csv"
